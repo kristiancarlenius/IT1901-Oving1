@@ -17,16 +17,16 @@ In the folder [`javafx-app\src\test\resources\it1901\`](/javafx-app/src/test/res
 
 The tests simulate clicks on the buttons and other elements to check if the UI  behaves as expected.
 
-#### AppTest.java
+#### [AppTest.java](/javafx-app/src/test/java/ntnu/it1901/ui/AppTest.java)
 
 This suite tests basic elements to verify that the UI is loaded as expected.
 
-#### PrimaryControllerTest.java
+#### [PrimaryControllerTest.java](/javafx-app/src/test/java/ntnu/it1901/ui/PrimaryControllerTest.java)
 
 This test suite checks the primary view (Overview). There are tests for checking basic interactions as loading files, copying to clipboard and labels.
 
 For example the test for copy to clipboard will attempt to press the "Copy" button and then will look for expected elements in the clipboard contents such as content labels and the hashes themselves.
 
-#### SecondaryControllerTest.java
+#### [SecondaryControllerTest.java](/javafx-app/src/test/java/ntnu/it1901/ui/SecondaryControllerTest.java)
 
 This test suite checks the secondary view (Details). There are tests for checking basic interactions as verifying the hash values using the text inputs and also label content.

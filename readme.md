@@ -10,7 +10,7 @@ The repository contains a JavaFX project with a Maven setup for minimum Java 17 
 
 ## Application implementation status
 
-To make the project more interesting, it is the start of a file checksum calculator (look for // TODO) markers). The core logic is almost implemented (in ChecksumCalculator.java), the fxml files (in primary.fxml  and secondary.fxml are almost complete, but the controller classes (in PrimaryController.java and SecondaryController.java are missing some functionality.
+To make the project more interesting, it is the start of a file checksum calculator (look for // TODO) markers). The core logic is almost implemented (in `ChecksumCalculator.java`), the fxml files (in `primary.fxml`  and `secondary.fxml` are almost complete, but the controller classes (in `PrimaryController.java` and `SecondaryController.java` are missing some functionality.
 
 At the curent stage we are mainly concerned with getting the functionality done and we will brush up the UI details later.
 
@@ -26,5 +26,5 @@ The secondary (details) view displays the information about the selected item in
 
 ## Tests
 
-The project is set up with automatic tests with JUnit and TestFX ad has tests implemented fo the basic functionality. Currently several tests in ChecksumCalculatorTest.java, PrimaryControllerTest.java and SecondaryControllerTest.java are failing.
+The project is set up with automatic tests with JUnit and TestFX ad has tests implemented fo the basic functionality. Currently several tests in `ChecksumCalculatorTest.java`, `PrimaryControllerTest.java` and `SecondaryControllerTest.java` are failing.
 See the test [readme](/javafx-app/src/test/java/ntnu/it1901/readme.md) for details about the tests.
