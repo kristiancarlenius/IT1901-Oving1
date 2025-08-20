@@ -1,0 +1,32 @@
+<FindBugsFilter>
+    <Match>
+        <!-- UI binding reasons -->
+        <Bug pattern="EI_EXPOSE_REP" />
+        <Class name="ntnu.it1901.core.FileEntry" />
+    </Match>
+    <Match>
+        <!-- UI binding reasons -->
+        <Bug pattern="EI_EXPOSE_REP" />
+        <Class name="ntnu.it1901.core.utils.ChecksumCalculator" />
+    </Match>
+    <Match>
+        <!-- Testability reasons -->
+        <Bug pattern="MS_EXPOSE_REP" />
+        <Class name="ntnu.it1901.ui.App" />
+    </Match>
+    <Match>
+        <!-- singleton needed -->
+        <Bug pattern="MS_EXPOSE_REP" />
+        <Class name="ntnu.it1901.core.Context" />
+    </Match>
+    <Match>
+        <!-- singleton needed -->
+        <Bug pattern="EI_EXPOSE_REP2" />
+        <Class name="ntnu.it1901.core.Context" />
+    </Match>
+    <Match>
+        <!-- singleton needed -->
+        <Bug pattern="EI_EXPOSE_REP" />
+        <Class name="ntnu.it1901.core.Context" />
+    </Match>
+</FindBugsFilter>
