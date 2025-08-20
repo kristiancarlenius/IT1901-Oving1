@@ -28,3 +28,12 @@ The secondary (**Details**) view displays the information about the selected ite
 
 The project is set up with automatic tests with JUnit and TestFX ad has tests implemented fo the basic functionality. Currently several tests in `ChecksumCalculatorTest.java`, `PrimaryControllerTest.java` and `SecondaryControllerTest.java` are failing.
 See the test folder [readme](/javafx-app/src/test/java/ntnu/it1901/readme.md) for details about the tests.
+
+## Trying it out
+
+Project can be tried out by cd-ing into the corresponding folder and using mvn:
+
+* compile with `mvn compile` (after cd javafx-app of course)
+* test with `mvn test` (it should fail until you complete the exercise)
+* run all quality checks with `mvn verify`
+* run with `mvn javafx:run` (it should open, but not work properly)
