@@ -4,7 +4,7 @@ metadata:
 components:
   - name: checksum
     container:
-      image: havardei/custom-devfile-image:latest # adrianstoica/it1901:latest
+      image: adrianstoica/it1901:latest
       memoryLimit: 3Gi
       endpoints:
         - exposure: public
