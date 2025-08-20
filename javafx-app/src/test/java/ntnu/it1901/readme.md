@@ -4,13 +4,13 @@ This folder/package contains tests based on TestFX and JUnit for the Checksum Ca
 
 ## What is tested
 
-### FileSizeUtilTest.java
+### [FileSizeUtilTest.java](/javafx-app/src/test/java/ntnu/it1901/core/utils/FileSizeUtilTest.java)
 
 This is the test suite for the class dealing with producing human readable file sizes.
 
-### ChecksumCalculatorTest.java
+### [ChecksumCalculatorTest.java](/javafx-app/src/test/java/ntnu/it1901/core/utils/ChecksumCalculatorTest.java)
 
-This is the test suite for the class dealing with producing human file hashes with the MD5 and SHA 256 algorithms.
+This is the test suite for the class dealing with producing human file hashes with the MD5 and SHA256 algorithms.
 In the folder [`javafx-app\src\test\resources\it1901\`](/javafx-app/src/test/resources/it1901/) there are the input files for the tests. The expected hashes are produced with command line tools like md5sum and sha256sum.
 
 ### UI Tests
