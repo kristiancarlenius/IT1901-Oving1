@@ -27,4 +27,4 @@ The secondary (details) view displays the information about the selected item in
 ## Tests
 
 The project is set up with automatic tests with JUnit and TestFX ad has tests implemented fo the basic functionality. Currently several tests in ChecksumCalculatorTest.java, PrimaryControllerTest.java and SecondaryControllerTest.java are failing.
-See the test readme for details about the tests.
+See the test [readme](/javafx-app/src/test/java/ntnu/it1901/readme.md) for details about the tests.
