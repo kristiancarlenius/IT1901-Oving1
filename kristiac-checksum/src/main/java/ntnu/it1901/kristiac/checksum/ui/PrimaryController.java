@@ -1,4 +1,4 @@
-package ntnu.it1901.ui;
+package ntnu.it1901.kristiac.checksum.ui;
 
 import java.io.File;
 import java.io.FileInputStream;
@@ -21,8 +21,8 @@ import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.stage.FileChooser;
-import ntnu.it1901.core.Context;
-import ntnu.it1901.core.FileEntry;
+import ntnu.it1901.core.kristiac.checksum.Context;
+import ntnu.it1901.core.kristiac.checksum.FileEntry;
 
 /**
  * Initial view controller.

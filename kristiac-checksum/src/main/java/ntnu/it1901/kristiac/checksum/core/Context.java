@@ -1,4 +1,4 @@
-package ntnu.it1901.core;
+package ntnu.it1901.kristiac.checksum.core;
 
 import java.util.ArrayList;
 import java.util.List;

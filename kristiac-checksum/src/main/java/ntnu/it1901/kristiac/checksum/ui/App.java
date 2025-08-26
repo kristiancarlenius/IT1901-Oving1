@@ -1,4 +1,4 @@
-package ntnu.it1901.ui;
+package ntnu.it1901.kristiac.checksum.ui;
 
 import java.io.IOException;
 import javafx.application.Application;

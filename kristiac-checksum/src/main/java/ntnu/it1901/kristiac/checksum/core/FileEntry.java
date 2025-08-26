@@ -1,4 +1,4 @@
-package ntnu.it1901.core;
+package ntnu.it1901.kristiac.checksum.core;
 
 import java.io.File;
 import java.nio.file.Files;
@@ -9,8 +9,8 @@ import javafx.beans.property.SimpleStringProperty;
 import javafx.beans.property.StringProperty;
 import javafx.beans.value.ChangeListener;
 import javafx.beans.value.ObservableValue;
-import ntnu.it1901.core.utils.ChecksumCalculator;
-import ntnu.it1901.core.utils.FileSizeUtil;
+import ntnu.it1901.kristiac.checksum.core.utils.ChecksumCalculator;
+import ntnu.it1901.kristiac.checksum.core.utils.FileSizeUtil;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

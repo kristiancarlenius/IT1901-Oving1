@@ -12,7 +12,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<VBox alignment="TOP_CENTER" prefHeight="500.0" prefWidth="950.0" spacing="20.0" xmlns="http://javafx.com/javafx/null" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ntnu.it1901.ui.SecondaryController">
+<VBox alignment="TOP_CENTER" prefHeight="500.0" prefWidth="950.0" spacing="20.0" xmlns="http://javafx.com/javafx/null" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ntnu.it1901.kristiac.checksum.ui.SecondaryController">
     <children>
     <HBox alignment="CENTER_LEFT" prefHeight="47.0" prefWidth="910.0" spacing="20.0">
          <children>

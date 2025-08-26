@@ -1,4 +1,4 @@
-package ntnu.it1901.core.utils;
+package ntnu.it1901.kristiac.checksum.core.utils;
 
 import java.io.File;
 import java.io.IOException;
@@ -150,12 +150,42 @@ public class ChecksumCalculator implements Runnable {
   }
 
   private synchronized void calculateMd5() throws NoSuchAlgorithmException, IOException {
-    //TODO: calculate MD5 hash, set md5 property
-  }
+    java.security.MessageDigest digest = java.security.MessageDigest.getInstance("MD5");
+    try (java.io.InputStream is = Files.newInputStream(file.toPath())) {
+        byte[] buffer = new byte[BUFFER_SIZE];
+        int bytesRead;
+        while ((bytesRead = is.read(buffer)) != -1) {
+            digest.update(buffer, 0, bytesRead);
+            incSteps();
+            updateProgress();
+        }
+    }
+    byte[] hash = digest.digest();
+    StringBuilder sb = new StringBuilder();
+    for (byte b : hash) {
+        sb.append(String.format("%02x", b));
+    }
+    md5.set(sb.toString());
+}
 
-  private synchronized void calculateSha256()  throws NoSuchAlgorithmException, IOException {
-   //TODO: calculate SHA 256 hash, set sha256 property
-  }
+  private synchronized void calculateSha256() throws NoSuchAlgorithmException, IOException {
+    java.security.MessageDigest digest = java.security.MessageDigest.getInstance("SHA-256");
+    try (java.io.InputStream is = Files.newInputStream(file.toPath())) {
+        byte[] buffer = new byte[BUFFER_SIZE];
+        int bytesRead;
+        while ((bytesRead = is.read(buffer)) != -1) {
+            digest.update(buffer, 0, bytesRead);
+            incSteps();
+            updateProgress();
+        }
+    }
+    byte[] hash = digest.digest();
+    StringBuilder sb = new StringBuilder();
+    for (byte b : hash) {
+        sb.append(String.format("%02x", b));
+    }
+    sha256.set(sb.toString());
+}
 
   @Override
   public void run() {

@@ -1,4 +1,4 @@
-package ntnu.it1901.core.utils;
+package ntnu.it1901.kristiac.checksum.core.utils;
 
 import java.text.CharacterIterator;
 import java.text.StringCharacterIterator;
